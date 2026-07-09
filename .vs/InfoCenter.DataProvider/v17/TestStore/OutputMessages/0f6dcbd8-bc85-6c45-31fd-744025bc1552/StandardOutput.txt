@@ -1,0 +1,125 @@
+Cleaning up existing test data...
+=== ICS-147 Implementation Status Check ===
+
+--- Testing: Simple extension ---
+Pattern: '*.test'
+Query imported as: 'archive_test_query_1(15)' (ID: 81881)
+Executing query 81881 with 3 parameters and resultNameMatch='*.test'
+Error:   Error on query execution: Property 'isArchived' has not been defined and the schema does not allow additional properties. Path 'execution.isArchived', line 1, position 184.
+
+  Expected: True
+  But was:  False
+
+
+--- Testing: Prefix with wildcard ---
+Pattern: 'Test_*'
+Query imported as: 'archive_test_query_1(16)' (ID: 81900)
+Executing query 81900 with 3 parameters and resultNameMatch='Test_*'
+Error: Multiple failures or warnings in test:
+  1)   Error on query execution: Property 'isArchived' has not been defined and the schema does not allow additional properties. Path 'execution.isArchived', line 1, position 184.
+
+  Expected: True
+  But was:  False
+
+  2)   Error on query execution: Property 'isArchived' has not been defined and the schema does not allow additional properties. Path 'execution.isArchived', line 1, position 159.
+
+  Expected: True
+  But was:  False
+
+
+
+--- Testing: Fixed name without wildcard ---
+Pattern: 'FixedName'
+Query imported as: 'archive_test_query_1(17)' (ID: 81938)
+Executing query 81938 with 3 parameters and resultNameMatch='FixedName'
+Error: Multiple failures or warnings in test:
+  1)   Error on query execution: Property 'isArchived' has not been defined and the schema does not allow additional properties. Path 'execution.isArchived', line 1, position 184.
+
+  Expected: True
+  But was:  False
+
+  2)   Error on query execution: Property 'isArchived' has not been defined and the schema does not allow additional properties. Path 'execution.isArchived', line 1, position 159.
+
+  Expected: True
+  But was:  False
+
+  3)   Error on query execution: Property 'isArchived' has not been defined and the schema does not allow additional properties. Path 'execution.isArchived', line 1, position 184.
+
+  Expected: True
+  But was:  False
+
+
+
+--- Testing: Complex pattern with multiple parts ---
+Pattern: '*_Custom_*'
+Found 0 existing test executions in archive to clean up
+Cleanup completed.
+Query imported as: 'archive_test_query_1(18)' (ID: 81976)
+Executing query 81976 with 3 parameters and resultNameMatch='*_Custom_*'
+Error: Multiple failures or warnings in test:
+  1)   Error on query execution: Property 'isArchived' has not been defined and the schema does not allow additional properties. Path 'execution.isArchived', line 1, position 184.
+
+  Expected: True
+  But was:  False
+
+  2)   Error on query execution: Property 'isArchived' has not been defined and the schema does not allow additional properties. Path 'execution.isArchived', line 1, position 159.
+
+  Expected: True
+  But was:  False
+
+  3)   Error on query execution: Property 'isArchived' has not been defined and the schema does not allow additional properties. Path 'execution.isArchived', line 1, position 184.
+
+  Expected: True
+  But was:  False
+
+  4)   Error on query execution: Property 'isArchived' has not been defined and the schema does not allow additional properties. Path 'execution.isArchived', line 1, position 159.
+
+  Expected: True
+  But was:  False
+
+
+
+--- Testing: Default behavior (no pattern) ---
+Pattern: 'null'
+Query imported as: 'archive_test_query_1(19)' (ID: 82014)
+Executing query 82014 with 3 parameters
+Error: Multiple failures or warnings in test:
+  1)   Error on query execution: Property 'isArchived' has not been defined and the schema does not allow additional properties. Path 'execution.isArchived', line 1, position 184.
+
+  Expected: True
+  But was:  False
+
+  2)   Error on query execution: Property 'isArchived' has not been defined and the schema does not allow additional properties. Path 'execution.isArchived', line 1, position 159.
+
+  Expected: True
+  But was:  False
+
+  3)   Error on query execution: Property 'isArchived' has not been defined and the schema does not allow additional properties. Path 'execution.isArchived', line 1, position 184.
+
+  Expected: True
+  But was:  False
+
+  4)   Error on query execution: Property 'isArchived' has not been defined and the schema does not allow additional properties. Path 'execution.isArchived', line 1, position 159.
+
+  Expected: True
+  But was:  False
+
+  5)   Error on query execution: Property 'isArchived' has not been defined and the schema does not allow additional properties. Path 'execution.isArchived', line 1, position 184.
+
+  Expected: True
+  But was:  False
+
+
+
+=== Summary ===
+If actual results don't match expected patterns, then ICS-147 is not yet implemented.
+The DataProvider correctly passes the resultNameMatch parameter to ICS,
+but ICS backend needs to be updated to handle this parameter.
+
+Note: Query name differences (e.g., version numbers) are normal ICS behavior
+for duplicate handling and don't indicate a problem with the tests.
+Cleaning up existing test data...
+Found 0 existing test executions in archive to clean up
+Cleanup completed.
+Cleaned up test query: archive_test_query_1(19)
+ICS-147 status check completed. See console output for details.

@@ -1,0 +1,16 @@
+{
+  "profiles": {
+    "InfoCenter.DataProvider.Tests": {
+      "commandName": "Project",
+      "commandLineArgs": "Infocenter.DataProvider.Tests.xml",
+      "workingDirectory": "C:\\Work\\Bitbucket\\ICW\\infocenter.dataprovider\\tests",
+      "environmentVariables": {
+        "NUNIT_WORK_DIRECTORY": "C:\\Work\\Bitbucket\\ICW\\infocenter.dataprovider\\tests",
+        "SERVICE_URL": "http://192.168.123.148:10005",
+        "XML_DATA_PATH": "C:\\Work\\Bitbucket\\ICW\\infocenter.dataprovider\\artifacts\\schema\\runtime\\mockup\\query\\",
+        "XML_META_DATA_PATH": "C:\\Work\\Bitbucket\\ICW\\infocenter.dataprovider\\artifacts\\schema\\metadata\\configuration\\elementtypes-example-xml\\",
+        "JSON_SCHEMA_PATH": "C:\\Work\\Bitbucket\\ICW\\infocenter.dataprovider\\artifacts\\schema\\"
+      }
+    }
+  }
+}

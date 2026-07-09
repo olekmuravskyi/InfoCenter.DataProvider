@@ -1,0 +1,62 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net8.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+		<description>InfoCenter DataProvider</description>
+		<releaseNotes>Initial release</releaseNotes>
+		<Copyright>Copyright (c) 2025 by Transware AG</Copyright>
+		<AssemblyVersion>1.0.136</AssemblyVersion>
+		<FileVersion>1.0.136</FileVersion>
+		<version>1.0.136</version>
+		<GeneratePackageOnBuild>False</GeneratePackageOnBuild>
+		<Title>InfoCeter.DataProvider</Title>
+		<PackageOutputPath>..\..\nuget</PackageOutputPath>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<Compile Remove="DTOs\**" />
+		<Compile Remove="ICObjects\**" />
+		<Compile Remove="Repositories\Xml\**" />
+		<Compile Remove="Services\Xml\**" />
+		<EmbeddedResource Remove="DTOs\**" />
+		<EmbeddedResource Remove="ICObjects\**" />
+		<EmbeddedResource Remove="Repositories\Xml\**" />
+		<EmbeddedResource Remove="Services\Xml\**" />
+		<None Remove="DTOs\**" />
+		<None Remove="ICObjects\**" />
+		<None Remove="Repositories\Xml\**" />
+		<None Remove="Services\Xml\**" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<Compile Remove="Models\ICSObjects\EntityDetails.cs" />
+		<Compile Remove="Models\ICSObjects\ICColumns.cs" />
+		<Compile Remove="Models\ICSObjects\ICConditions.cs" />
+		<Compile Remove="Repositories\Interfaces\IICEntityRepository.cs" />
+		<Compile Remove="Repositories\Interfaces\IICFieldRepository.cs" />
+		<Compile Remove="Repositories\Interfaces\IICLogicalObjectRepository.cs" />
+		<Compile Remove="Repositories\Interfaces\IICRelationRepository.cs" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<PackageReference Include="InfoCenter.Common" Version="1.0.92-develop" />
+		<PackageReference Include="InfoCenter.Auth" Version="1.0.8-develop" />
+		<PackageReference Include="InfoCenter.Http" Version="1.0.12-develop" />
+		<PackageReference Include="InfoCenter.Mail" Version="1.0.7-develop" />
+		<PackageReference Include="InfoCenter.Util" Version="1.0.16-develop" />
+		<PackageReference Include="InfoCenter.Yaml" Version="1.0.6-develop" />
+		<PackageReference Include="Microsoft.Extensions.Caching.Memory" Version="9.0.1" />
+		<PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="9.0.1" />
+		<PackageReference Include="Microsoft.Extensions.Hosting" Version="9.0.1" />
+		<PackageReference Include="Microsoft.Extensions.Http" Version="9.0.1" />
+		<PackageReference Include="Microsoft.Extensions.Logging" Version="9.0.1" />
+		<PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+		<PackageReference Include="Newtonsoft.Json.Schema" Version="4.0.1" />
+		<PackageReference Include="YamlDotNet" Version="16.3.0" />
+
+
+	</ItemGroup>
+
+</Project>

@@ -1,0 +1,74 @@
+InfoCenter.DataProvider.Tests.ICSTestEnvironment
+=== ICS-147 Implementation Status Check ===
+
+--- Testing: Simple extension ---
+Pattern: '*.test'
+[2026-02-18 11:59:35.163] [REQ] [exec-query] [6be9] {"schema":{"id":"http://infocenter.transware.de/ics-webservice/infocenter/exec-query-payload-schema.json","version":1},"queryId":129385,"isQueryForCount":false,"parameters":[{"parameterId":1,"value":"10001572353"},{"parameterId":2,"value":"V"},{"parameterId":3,"value":"W"}],"sortOrder":[],"maxRecords":null,"resultNameMatch":"*.test","dataContainer":null}
+[2026-02-18 11:59:35.264] [RES] [exec-query] [6be9]{"execId":129736,"schema":{"id":"http://infocenter.transware.de/ics-webservice/infocenter/exec-query-response-schema.json","version":1}}
+[2026-02-18 11:59:35.266] [REQ] [get-execution] [ff02] {"schema":{"id":"http://infocenter.transware.de/ics-webservice/infocenter/get-execution-payload-schema.json","version":1},"execId":129736}
+[2026-02-18 11:59:35.275] [RES] [get-execution] [ff02]{"execution":{"attributes":null,"dataContainer":null,"errMsg":"","errNr":0,"errorTime":null,"execId":129736,"executionFinishedTime":null,"executionStartTime":"2026-02-18T10:59:35.367000Z","isArchived":false,"isQueryForCount":false,"login":"USER1","maxRecords":1000000,"parameters":[{"parameterId":1,"value":"10001572353"},{"parameterId":2,"value":"V"},{"parameterId":3,"value":"W"}],"queryId":129385,"queryName":"archive_test_query_1","requestTime":"2026-02-18T10:59:35.363000Z","resultCount":0,"resultId":0,"resultName":"archive_test_query_1.test.erg","sortOrder":[],"state":"EXECUTING","tenantCode":"3910","tenantId":100,"userId":2},"schema":{"id":"http://infocenter.transware.de/ics-webservice/infocenter/get-execution-response-schema.json","version":1}}
+Query name: 'archive_test_query_1'
+Result name: 'archive_test_query_1.test.erg'
+Expected if ICS-147 working: 'archive_test_query_1.test.erg'
+Pattern applied: True
+[2026-02-18 11:59:36.542] [REQ] [remove-execution] [744e] {"schema":{"id":"http://infocenter.transware.de/ics-webservice/infocenter/remove-execution-payload-schema.json","version":1},"execId":129736,"removeMode":"DELETE"}
+[2026-02-18 11:59:36.685] [RES] [remove-execution] [744e]{"schema":{"id":"http://infocenter.transware.de/ics-webservice/infocenter/remove-execution-response-schema.json","version":1},"success":true}
+
+--- Testing: Prefix with wildcard ---
+Pattern: 'Test_*'
+[2026-02-18 11:59:36.694] [REQ] [exec-query] [b6ac] {"schema":{"id":"http://infocenter.transware.de/ics-webservice/infocenter/exec-query-payload-schema.json","version":1},"queryId":129385,"isQueryForCount":false,"parameters":[{"parameterId":1,"value":"10001572353"},{"parameterId":2,"value":"V"},{"parameterId":3,"value":"W"}],"sortOrder":[],"maxRecords":null,"resultNameMatch":"Test_*","dataContainer":null}
+[2026-02-18 11:59:36.817] [RES] [exec-query] [b6ac]{"execId":129757,"schema":{"id":"http://infocenter.transware.de/ics-webservice/infocenter/exec-query-response-schema.json","version":1}}
+[2026-02-18 11:59:36.820] [REQ] [get-execution] [f142] {"schema":{"id":"http://infocenter.transware.de/ics-webservice/infocenter/get-execution-payload-schema.json","version":1},"execId":129757}
+[2026-02-18 11:59:36.828] [RES] [get-execution] [f142]{"execution":{"attributes":null,"dataContainer":null,"errMsg":"","errNr":0,"errorTime":null,"execId":129757,"executionFinishedTime":null,"executionStartTime":null,"isArchived":false,"isQueryForCount":false,"login":"USER1","maxRecords":1000000,"parameters":[{"parameterId":1,"value":"10001572353"},{"parameterId":2,"value":"V"},{"parameterId":3,"value":"W"}],"queryId":129385,"queryName":"archive_test_query_1","requestTime":"2026-02-18T10:59:36.917000Z","resultCount":0,"resultId":0,"resultName":"Test_archive_test_query_1.erg","sortOrder":[],"state":"WAITING","tenantCode":"3910","tenantId":100,"userId":2},"schema":{"id":"http://infocenter.transware.de/ics-webservice/infocenter/get-execution-response-schema.json","version":1}}
+Query name: 'archive_test_query_1'
+Result name: 'Test_archive_test_query_1.erg'
+Expected if ICS-147 working: 'Test_archive_test_query_1.erg'
+Pattern applied: True
+[2026-02-18 11:59:37.673] [REQ] [remove-execution] [4350] {"schema":{"id":"http://infocenter.transware.de/ics-webservice/infocenter/remove-execution-payload-schema.json","version":1},"execId":129757,"removeMode":"DELETE"}
+[2026-02-18 11:59:37.819] [RES] [remove-execution] [4350]{"schema":{"id":"http://infocenter.transware.de/ics-webservice/infocenter/remove-execution-response-schema.json","version":1},"success":true}
+
+--- Testing: Fixed name without wildcard ---
+Pattern: 'FixedName'
+[2026-02-18 11:59:37.831] [REQ] [exec-query] [460c] {"schema":{"id":"http://infocenter.transware.de/ics-webservice/infocenter/exec-query-payload-schema.json","version":1},"queryId":129385,"isQueryForCount":false,"parameters":[{"parameterId":1,"value":"10001572353"},{"parameterId":2,"value":"V"},{"parameterId":3,"value":"W"}],"sortOrder":[],"maxRecords":null,"resultNameMatch":"FixedName","dataContainer":null}
+[2026-02-18 11:59:37.931] [RES] [exec-query] [460c]{"execId":129778,"schema":{"id":"http://infocenter.transware.de/ics-webservice/infocenter/exec-query-response-schema.json","version":1}}
+[2026-02-18 11:59:37.933] [REQ] [get-execution] [37f9] {"schema":{"id":"http://infocenter.transware.de/ics-webservice/infocenter/get-execution-payload-schema.json","version":1},"execId":129778}
+[2026-02-18 11:59:37.940] [RES] [get-execution] [37f9]{"execution":{"attributes":null,"dataContainer":null,"errMsg":"","errNr":0,"errorTime":null,"execId":129778,"executionFinishedTime":null,"executionStartTime":"2026-02-18T10:59:38.030000Z","isArchived":false,"isQueryForCount":false,"login":"USER1","maxRecords":1000000,"parameters":[{"parameterId":1,"value":"10001572353"},{"parameterId":2,"value":"V"},{"parameterId":3,"value":"W"}],"queryId":129385,"queryName":"archive_test_query_1","requestTime":"2026-02-18T10:59:38.030000Z","resultCount":0,"resultId":0,"resultName":"FixedName.erg","sortOrder":[],"state":"EXECUTING","tenantCode":"3910","tenantId":100,"userId":2},"schema":{"id":"http://infocenter.transware.de/ics-webservice/infocenter/get-execution-response-schema.json","version":1}}
+Query name: 'archive_test_query_1'
+Result name: 'FixedName.erg'
+Expected if ICS-147 working: 'FixedName.erg'
+Pattern applied: True
+[2026-02-18 11:59:39.216] [REQ] [remove-execution] [d57b] {"schema":{"id":"http://infocenter.transware.de/ics-webservice/infocenter/remove-execution-payload-schema.json","version":1},"execId":129778,"removeMode":"DELETE"}
+[2026-02-18 11:59:39.401] [RES] [remove-execution] [d57b]{"schema":{"id":"http://infocenter.transware.de/ics-webservice/infocenter/remove-execution-response-schema.json","version":1},"success":true}
+
+--- Testing: Complex pattern with multiple parts ---
+Pattern: '*_Custom_*'
+[2026-02-18 11:59:39.413] [REQ] [exec-query] [bd3b] {"schema":{"id":"http://infocenter.transware.de/ics-webservice/infocenter/exec-query-payload-schema.json","version":1},"queryId":129385,"isQueryForCount":false,"parameters":[{"parameterId":1,"value":"10001572353"},{"parameterId":2,"value":"V"},{"parameterId":3,"value":"W"}],"sortOrder":[],"maxRecords":null,"resultNameMatch":"*_Custom_*","dataContainer":null}
+[2026-02-18 11:59:39.629] [RES] [exec-query] [bd3b]{"execId":129799,"schema":{"id":"http://infocenter.transware.de/ics-webservice/infocenter/exec-query-response-schema.json","version":1}}
+[2026-02-18 11:59:39.631] [REQ] [get-execution] [8b14] {"schema":{"id":"http://infocenter.transware.de/ics-webservice/infocenter/get-execution-payload-schema.json","version":1},"execId":129799}
+[2026-02-18 11:59:39.638] [RES] [get-execution] [8b14]{"execution":{"attributes":null,"dataContainer":null,"errMsg":"","errNr":0,"errorTime":null,"execId":129799,"executionFinishedTime":null,"executionStartTime":"2026-02-18T10:59:39.730000Z","isArchived":false,"isQueryForCount":false,"login":"USER1","maxRecords":1000000,"parameters":[{"parameterId":1,"value":"10001572353"},{"parameterId":2,"value":"V"},{"parameterId":3,"value":"W"}],"queryId":129385,"queryName":"archive_test_query_1","requestTime":"2026-02-18T10:59:39.727000Z","resultCount":0,"resultId":0,"resultName":"archive_test_query_1_Custom_archive_test_query_1.erg","sortOrder":[],"state":"EXECUTING","tenantCode":"3910","tenantId":100,"userId":2},"schema":{"id":"http://infocenter.transware.de/ics-webservice/infocenter/get-execution-response-schema.json","version":1}}
+Query name: 'archive_test_query_1'
+Result name: 'archive_test_query_1_Custom_archive_test_query_1.erg'
+Expected if ICS-147 working: 'archive_test_query_1_Custom_archive_test_query_1.erg'
+Pattern applied: True
+[2026-02-18 11:59:40.680] [REQ] [remove-execution] [986a] {"schema":{"id":"http://infocenter.transware.de/ics-webservice/infocenter/remove-execution-payload-schema.json","version":1},"execId":129799,"removeMode":"DELETE"}
+[2026-02-18 11:59:40.848] [RES] [remove-execution] [986a]{"schema":{"id":"http://infocenter.transware.de/ics-webservice/infocenter/remove-execution-response-schema.json","version":1},"success":true}
+
+--- Testing: Default behavior (no pattern) ---
+Pattern: 'null'
+[2026-02-18 11:59:40.859] [REQ] [exec-query] [154c] {"schema":{"id":"http://infocenter.transware.de/ics-webservice/infocenter/exec-query-payload-schema.json","version":1},"queryId":129385,"isQueryForCount":false,"parameters":[{"parameterId":1,"value":"10001572353"},{"parameterId":2,"value":"V"},{"parameterId":3,"value":"W"}],"sortOrder":[],"maxRecords":null,"resultNameMatch":null,"dataContainer":null}
+[2026-02-18 11:59:41.078] [RES] [exec-query] [154c]{"execId":129820,"schema":{"id":"http://infocenter.transware.de/ics-webservice/infocenter/exec-query-response-schema.json","version":1}}
+[2026-02-18 11:59:41.081] [REQ] [get-execution] [3f7f] {"schema":{"id":"http://infocenter.transware.de/ics-webservice/infocenter/get-execution-payload-schema.json","version":1},"execId":129820}
+[2026-02-18 11:59:41.088] [RES] [get-execution] [3f7f]{"execution":{"attributes":null,"dataContainer":null,"errMsg":"","errNr":0,"errorTime":null,"execId":129820,"executionFinishedTime":null,"executionStartTime":"2026-02-18T10:59:41.180000Z","isArchived":false,"isQueryForCount":false,"login":"USER1","maxRecords":1000000,"parameters":[{"parameterId":1,"value":"10001572353"},{"parameterId":2,"value":"V"},{"parameterId":3,"value":"W"}],"queryId":129385,"queryName":"archive_test_query_1","requestTime":"2026-02-18T10:59:41.177000Z","resultCount":0,"resultId":0,"resultName":"archive_test_query_1.erg","sortOrder":[],"state":"EXECUTING","tenantCode":"3910","tenantId":100,"userId":2},"schema":{"id":"http://infocenter.transware.de/ics-webservice/infocenter/get-execution-response-schema.json","version":1}}
+Query name: 'archive_test_query_1'
+Result name: 'archive_test_query_1.erg'
+[2026-02-18 11:59:41.715] [REQ] [remove-execution] [b443] {"schema":{"id":"http://infocenter.transware.de/ics-webservice/infocenter/remove-execution-payload-schema.json","version":1},"execId":129820,"removeMode":"DELETE"}
+[2026-02-18 11:59:41.859] [RES] [remove-execution] [b443]{"schema":{"id":"http://infocenter.transware.de/ics-webservice/infocenter/remove-execution-response-schema.json","version":1},"success":true}
+
+=== Summary ===
+If actual results don't match expected patterns, then ICS-147 is not yet implemented.
+The DataProvider correctly passes the resultNameMatch parameter to ICS,
+but ICS backend needs to be updated to handle this parameter.
+
+Note: Query name differences (e.g., version numbers) are normal ICS behavior
+for duplicate handling and don't indicate a problem with the tests.
+ICS-147 status check completed. See console output for details.

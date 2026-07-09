@@ -1,0 +1,147 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\work\\Projects(Dev)\\infocenter.dataprovider\\InfoCenter.DataProvider\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{924984CF-2EB3-45FF-82F9-C897A951A0C1}|InfoCenter.DataProvider\\InfoCenter.DataProvider.csproj|c:\\work\\projects(dev)\\infocenter.dataprovider\\infocenter.dataprovider\\infocenter.dataprovider\\repositories\\rest\\restobjectsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{924984CF-2EB3-45FF-82F9-C897A951A0C1}|InfoCenter.DataProvider\\InfoCenter.DataProvider.csproj|solutionrelative:infocenter.dataprovider\\repositories\\rest\\restobjectsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{924984CF-2EB3-45FF-82F9-C897A951A0C1}|InfoCenter.DataProvider\\InfoCenter.DataProvider.csproj|c:\\work\\projects(dev)\\infocenter.dataprovider\\infocenter.dataprovider\\infocenter.dataprovider\\services\\rest\\restdataproviderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{924984CF-2EB3-45FF-82F9-C897A951A0C1}|InfoCenter.DataProvider\\InfoCenter.DataProvider.csproj|solutionrelative:infocenter.dataprovider\\services\\rest\\restdataproviderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{924984CF-2EB3-45FF-82F9-C897A951A0C1}|InfoCenter.DataProvider\\InfoCenter.DataProvider.csproj|c:\\work\\projects(dev)\\infocenter.dataprovider\\infocenter.dataprovider\\infocenter.dataprovider\\services\\interfaces\\idataproviderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{924984CF-2EB3-45FF-82F9-C897A951A0C1}|InfoCenter.DataProvider\\InfoCenter.DataProvider.csproj|solutionrelative:infocenter.dataprovider\\services\\interfaces\\idataproviderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7323873-4BC6-40F0-A5FF-1C4264C0F004}|InfoCenter.DataProvider.Tests\\InfoCenter.DataProvider.Tests.csproj|c:\\work\\projects(dev)\\infocenter.dataprovider\\infocenter.dataprovider\\infocenter.dataprovider.tests\\archivetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7323873-4BC6-40F0-A5FF-1C4264C0F004}|InfoCenter.DataProvider.Tests\\InfoCenter.DataProvider.Tests.csproj|solutionrelative:infocenter.dataprovider.tests\\archivetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{924984CF-2EB3-45FF-82F9-C897A951A0C1}|InfoCenter.DataProvider\\InfoCenter.DataProvider.csproj|c:\\work\\projects(dev)\\infocenter.dataprovider\\infocenter.dataprovider\\infocenter.dataprovider\\repositories\\interfaces\\iicobjectsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{924984CF-2EB3-45FF-82F9-C897A951A0C1}|InfoCenter.DataProvider\\InfoCenter.DataProvider.csproj|solutionrelative:infocenter.dataprovider\\repositories\\interfaces\\iicobjectsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{924984CF-2EB3-45FF-82F9-C897A951A0C1}|InfoCenter.DataProvider\\InfoCenter.DataProvider.csproj|c:\\work\\projects(dev)\\infocenter.dataprovider\\infocenter.dataprovider\\infocenter.dataprovider\\utilities\\navigationmenuhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{924984CF-2EB3-45FF-82F9-C897A951A0C1}|InfoCenter.DataProvider\\InfoCenter.DataProvider.csproj|solutionrelative:infocenter.dataprovider\\utilities\\navigationmenuhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{924984CF-2EB3-45FF-82F9-C897A951A0C1}|InfoCenter.DataProvider\\InfoCenter.DataProvider.csproj|c:\\work\\projects(dev)\\infocenter.dataprovider\\infocenter.dataprovider\\infocenter.dataprovider\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{924984CF-2EB3-45FF-82F9-C897A951A0C1}|InfoCenter.DataProvider\\InfoCenter.DataProvider.csproj|solutionrelative:infocenter.dataprovider\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RestObjectsRepository.cs",
+              "DocumentMoniker": "C:\\work\\Projects(Dev)\\infocenter.dataprovider\\InfoCenter.DataProvider\\InfoCenter.DataProvider\\Repositories\\Rest\\RestObjectsRepository.cs",
+              "RelativeDocumentMoniker": "InfoCenter.DataProvider\\Repositories\\Rest\\RestObjectsRepository.cs",
+              "ToolTip": "C:\\work\\Projects(Dev)\\infocenter.dataprovider\\InfoCenter.DataProvider\\InfoCenter.DataProvider\\Repositories\\Rest\\RestObjectsRepository.cs",
+              "RelativeToolTip": "InfoCenter.DataProvider\\Repositories\\Rest\\RestObjectsRepository.cs",
+              "ViewState": "AQIAAKYAAAAAAAAAAAArwLcAAABDAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T09:05:40.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\work\\Projects(Dev)\\infocenter.dataprovider\\InfoCenter.DataProvider\\InfoCenter.DataProvider\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "InfoCenter.DataProvider\\DependencyInjection.cs",
+              "ToolTip": "C:\\work\\Projects(Dev)\\infocenter.dataprovider\\InfoCenter.DataProvider\\InfoCenter.DataProvider\\DependencyInjection.cs",
+              "RelativeToolTip": "InfoCenter.DataProvider\\DependencyInjection.cs",
+              "ViewState": "AQIAACcAAAAAAAAAAAAmwDsAAAA6AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T08:11:37.879Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "NavigationMenuHelper.cs",
+              "DocumentMoniker": "C:\\work\\Projects(Dev)\\infocenter.dataprovider\\InfoCenter.DataProvider\\InfoCenter.DataProvider\\Utilities\\NavigationMenuHelper.cs",
+              "RelativeDocumentMoniker": "InfoCenter.DataProvider\\Utilities\\NavigationMenuHelper.cs",
+              "ToolTip": "C:\\work\\Projects(Dev)\\infocenter.dataprovider\\InfoCenter.DataProvider\\InfoCenter.DataProvider\\Utilities\\NavigationMenuHelper.cs",
+              "RelativeToolTip": "InfoCenter.DataProvider\\Utilities\\NavigationMenuHelper.cs",
+              "ViewState": "AQIAAKUAAAAAAAAAAIA8wLYAAABcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T11:23:51.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ArchiveTests.cs",
+              "DocumentMoniker": "C:\\work\\Projects(Dev)\\infocenter.dataprovider\\InfoCenter.DataProvider\\InfoCenter.DataProvider.Tests\\ArchiveTests.cs",
+              "RelativeDocumentMoniker": "InfoCenter.DataProvider.Tests\\ArchiveTests.cs",
+              "ToolTip": "C:\\work\\Projects(Dev)\\infocenter.dataprovider\\InfoCenter.DataProvider\\InfoCenter.DataProvider.Tests\\ArchiveTests.cs",
+              "RelativeToolTip": "InfoCenter.DataProvider.Tests\\ArchiveTests.cs",
+              "ViewState": "AQIAAKYAAAAAAAAAAAAmwLgAAAA/AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T08:15:05.418Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IICObjectsRepository.cs",
+              "DocumentMoniker": "C:\\work\\Projects(Dev)\\infocenter.dataprovider\\InfoCenter.DataProvider\\InfoCenter.DataProvider\\Repositories\\Interfaces\\IICObjectsRepository.cs",
+              "RelativeDocumentMoniker": "InfoCenter.DataProvider\\Repositories\\Interfaces\\IICObjectsRepository.cs",
+              "ToolTip": "C:\\work\\Projects(Dev)\\infocenter.dataprovider\\InfoCenter.DataProvider\\InfoCenter.DataProvider\\Repositories\\Interfaces\\IICObjectsRepository.cs",
+              "RelativeToolTip": "InfoCenter.DataProvider\\Repositories\\Interfaces\\IICObjectsRepository.cs",
+              "ViewState": "AQIAACcAAAAAAAAAAIA8wDgAAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T08:05:02.846Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IDataProviderService.cs",
+              "DocumentMoniker": "C:\\work\\Projects(Dev)\\infocenter.dataprovider\\InfoCenter.DataProvider\\InfoCenter.DataProvider\\Services\\Interfaces\\IDataProviderService.cs",
+              "RelativeDocumentMoniker": "InfoCenter.DataProvider\\Services\\Interfaces\\IDataProviderService.cs",
+              "ToolTip": "C:\\work\\Projects(Dev)\\infocenter.dataprovider\\InfoCenter.DataProvider\\InfoCenter.DataProvider\\Services\\Interfaces\\IDataProviderService.cs",
+              "RelativeToolTip": "InfoCenter.DataProvider\\Services\\Interfaces\\IDataProviderService.cs",
+              "ViewState": "AQIAAGYAAAAAAAAAAADwv3YAAAA7AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T08:05:28.011Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RestDataProviderService.cs",
+              "DocumentMoniker": "C:\\work\\Projects(Dev)\\infocenter.dataprovider\\InfoCenter.DataProvider\\InfoCenter.DataProvider\\Services\\Rest\\RestDataProviderService.cs",
+              "RelativeDocumentMoniker": "InfoCenter.DataProvider\\Services\\Rest\\RestDataProviderService.cs",
+              "ToolTip": "C:\\work\\Projects(Dev)\\infocenter.dataprovider\\InfoCenter.DataProvider\\InfoCenter.DataProvider\\Services\\Rest\\RestDataProviderService.cs",
+              "RelativeToolTip": "InfoCenter.DataProvider\\Services\\Rest\\RestDataProviderService.cs",
+              "ViewState": "AQIAAJQBAAAAAAAAAAAUwK0BAAA3AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T12:40:52.686Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
